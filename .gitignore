@@ -1,0 +1,35 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.so
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+
+# Virtual envs
+.venv/
+venv/
+env/
+
+# Logs
+*.log
+
+# Model checkpoints / weights
+checkpoints/
+out/
+*.pt
+*.pth
+*.bin
+*.safetensors
+
+# HuggingFace-exported model dirs
+*_hf/
+
+# Datasets
+dataset/
+*.jsonl
+
+# Generated evaluation artifacts
+ceval_results/
